@@ -9,9 +9,9 @@ function App() {
   const loadColumns = () => {
     const savedColumns = localStorage.getItem('columns');
     return savedColumns ? JSON.parse(savedColumns) : [
-      { id: 1, name: 'Нужно сделать', tasks: [] },
-      { id: 2, name: 'Делается', tasks: [] },
-      { id: 3, name: 'Готово', tasks: [] },
+      { id: 1, name: 'Нужно сделать все хорошо', tasks: [] },
+      { id: 2, name: 'Делается все быстро', tasks: [] },
+      { id: 3, name: 'Готово самым лучшим образом', tasks: [] },
     ];
   };
 
